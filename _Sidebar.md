@@ -3,4 +3,4 @@
 
 
 # DBPerms
-[Commands]((https://github.com/StaticFX/DBUtilities/wiki/dbperms)
+[Commands](https://github.com/StaticFX/DBUtilities/wiki/dbperms)
